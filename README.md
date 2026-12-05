@@ -1,4 +1,18 @@
 
+## 🖥️ Application Preview
+
+<div align="center">
+
+<img src="Screenshot%202026-12-05%20221212.png" width="95%"/>
+
+<img src="Screenshot%202026-12-05%20221223.png" width="95%"/>
+
+<img src="Screenshot%202026-12-05%20221338.png" width="95%"/>
+
+</div>
+
+---
+
 <div align="center">
 
 # ⚡ EcoPulse AI
